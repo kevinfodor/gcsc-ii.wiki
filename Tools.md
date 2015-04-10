@@ -9,7 +9,7 @@
 
 **Schematic Capture, PCB**
 
-![http://www.cadsoft.de/cslogo.gif](http://www.cadsoft.de/cslogo.gif)
+![http://www.cadsoft.de/fileadmin/_processed_/csm_cslogo_d6ab018fc7.png](http://www.cadsoft.de/fileadmin/_processed_/csm_cslogo_d6ab018fc7.png)
 [CADSoft EagleCAD v6.2](http://www.cadsoft.de) - The name EAGLE is an acronym, which stands for Easily Applicable Graphical Layout Editor. This award winning software offers user friendly, powerful and affordable solutions for PCB design, including Schematic Capture, Board Layout and Autorouter. User Language Programs enable features such as simulation and 3D-visualization.
 
 **3D Visualization**
